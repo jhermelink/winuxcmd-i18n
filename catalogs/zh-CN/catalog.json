@@ -2378,9 +2378,9 @@
     "command.stat.option.terse": "以简洁格式打印信息",
     "command.stat.synopsis": "stat [OPTION]... FILE...",
     "command.stdbuf.description": "运行 COMMAND，并修改其标准流的缓冲操作。",
-    "command.stdbuf.error.invalid_mode": "无效的模式 '{}'",
+    "command.stdbuf.error.invalid_mode": "无效的模式 '{mode}'",
     "command.stdbuf.error.mode_required": "必须指定缓冲模式选项",
-    "command.stdbuf.synopsis": "stdbuf [OPTION]... COMMAND [ARG]...",
+    "command.stdbuf.synopsis": "stdbuf OPTION... COMMAND",
     "command.strings.description": "从 FILE(s) 中打印可打印字符串。\n\n对于每个 FILE，将所有长度至少为 MIN 个字符的可打印字符序列写入标准输出。\n没有 FILE 时，读取标准输入。\n\n长选项的必需参数对于短选项同样是必需的。\n\n  -a, --all                扫描每个文件的全部内容（默认）\n  -n, --bytes=MIN          打印至少包含 MIN 个字符的序列（默认 4）\n  -t, --radix=RADIX        在每个字符串前打印偏移量：o=八进制，d=十进制，x=十六进制\n  -e, --encoding=ENCODING  选择字符编码：\n                             s=7-bit-ascii（默认），S=8-bit-UTF8，\n                             b=16-bit-big-endian，l=16-bit-little-endian，\n                             B=32-bit-big-endian，L=32-bit-little-endian\n  -o                       在每个字符串前打印偏移量（-t o 的别名）\n\n退出状态：\n  0  找到任意字符串时\n  1  未找到字符串或发生错误时",
     "command.strings.option.NUM": "与 --bytes=MIN 相同",
     "command.strings.option.all": "扫描每个文件的全部内容（默认）",
@@ -3015,7 +3015,6 @@
     "core.error.command_not_found": "winuxcmd：未找到命令：{}",
     "core.error.invalid_option_context": "{}：选项在无效上下文中使用 -- {}",
     "legacy.006e5a24bf841aad": "envsubst: --variables 缺少 SHELL-FORMAT",
-    "legacy.00f38da4b38c6d9f": "stdbuf：对标准输入进行行缓冲没有意义",
     "legacy.01864130924b67ef": "  - 'unlink'",
     "legacy.01ac3b036e040547": "wpm：拒绝没有 sha256 的远程构件",
     "legacy.01e50ec35a0cd69e": "lsof：查询系统句柄表失败",
@@ -4091,7 +4090,12 @@
     "command.wpm.status.update_rollback_restored": "wpm：已恢复之前的安装",
     "command.wpm.error.update_rollback_failed": "wpm：回滚未能完整恢复之前的安装；请检查安装并运行 'wpm links rebuild --force'",
     "command.wpm.status.update_rollback_links_pending": "wpm：注意：{} 个命令链接暂时无法重新链接；关闭所有 niu 会话后运行 'wpm links rebuild --force'",
-    "command.dircolors.error.read_error": "{file}: 读取错误"
+    "command.dircolors.error.read_error": "{file}: 读取错误",
+    "command.stdbuf.option.input": "调整标准输入流缓冲",
+    "command.stdbuf.option.error": "调整标准错误流缓冲",
+    "command.stdbuf.option.output": "调整标准输出流缓冲",
+    "command.stdbuf.error.line_buffering_stdin": "对标准输入进行行缓冲没有意义",
+    "command.stdbuf.error.failed_to_run": "运行命令 '{command}' 失败：{reason}"
   },
   "schema": 1
 }
