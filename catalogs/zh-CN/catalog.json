@@ -3081,7 +3081,6 @@
     "legacy.28fdd50b6e99f2f8": "getopt：-s 或 --shell 参数后出现未知的 shell",
     "legacy.2a58ea07e972c9d0": "  -g        使用 glob 模式搜索",
     "legacy.2a95729a7d9ad0c7": "chmod: 递归操作 '/' 很危险\n",
-    "legacy.2d12372e04d937b5": "setenv LS_COLORS '",
     "legacy.2e21ab76119afeca": "mpicalc 2.0",
     "legacy.2e8b8b87be44962b": "user::rwx",
     "legacy.2e9fc66c2d54ae58": "不是 PE 可执行文件",
@@ -3091,7 +3090,6 @@
     "legacy.3196fe12a7c75d7c": "  -b        仅搜索二进制文件",
     "legacy.31bbd19709ff21f9": "ansi         ANSI/VT100 终端",
     "legacy.31bd2223d8976b3b": "pkill: pidfile 无效",
-    "legacy.322456c4407de3e4": "请尝试使用 'dircolors --help' 获取更多信息。",
     "legacy.33e2e2a3eb6b8372": "”保留为 ",
     "legacy.349cb10870b86ed0": "unset noglob;",
     "legacy.3614b5aac75c7580": "请尝试使用 'pgrep --help' 获取更多信息。",
@@ -3161,7 +3159,6 @@
     "legacy.6fa77f7f2c69d636": "install: 警告：Windows 不支持 --group\n",
     "legacy.7082782f5d9d2f66": "  -S, --span      跨所请求的月份显示",
     "legacy.70e8323e32a15c66": "' 的模式",
-    "legacy.715a799089cfa149": "文件操作数不能与 --print-database (-p) 结合使用",
     "legacy.7192c747d5dfebf3": "无法终止进程",
     "legacy.72d88b63266c4244": "栈为空",
     "legacy.733cda1e3842497a": "其他::rwx",
@@ -3327,7 +3324,6 @@
     "legacy.ee15970123de27c7": "install：跳过相同的目标 '",
     "legacy.eed50c74da2a9e71": "hmac256：",
     "legacy.f11db7884b980a27": "  -T, --test                测试 getopt(1) 版本（退出码 4）",
-    "legacy.f23096a4043bac2b": "';\nexport LS_COLORS\n",
     "legacy.f37aeb57c43d3b82": "  -V, --version             输出版本信息并退出",
     "legacy.f3abfe405c9c9ece": "  -o, --options <string>    短选项规范",
     "legacy.f3f30b66e464a261": "通配符输入必须恰好匹配一个文件",
@@ -3338,7 +3334,6 @@
     "legacy.f76e044207bd20fc": " （没有那个文件或目录）",
     "legacy.f98d16a2e673a36c": "要打补丁的文件： ",
     "legacy.fa46d74ce25252c7": "cal: 非法的日期值：请使用 1-31",
-    "legacy.faccc0e6f24376c9": "LS_COLORS='",
     "legacy.fe6794f5c50239bc": "pkill: 未指定匹配条件",
     "legacy.fe6eca621da96e74": "请尝试“getopt --help”以获取更多信息。",
     "legacy.fec3a2acfd427e71": "lsof：系统句柄数据无效",
@@ -4095,7 +4090,8 @@
     "command.wpm.status.links_user_skipped": "wpm：注意：用户范围链接未重建（未设置 LOCALAPPDATA）",
     "command.wpm.status.update_rollback_restored": "wpm：已恢复之前的安装",
     "command.wpm.error.update_rollback_failed": "wpm：回滚未能完整恢复之前的安装；请检查安装并运行 'wpm links rebuild --force'",
-    "command.wpm.status.update_rollback_links_pending": "wpm：注意：{} 个命令链接暂时无法重新链接；关闭所有 niu 会话后运行 'wpm links rebuild --force'"
+    "command.wpm.status.update_rollback_links_pending": "wpm：注意：{} 个命令链接暂时无法重新链接；关闭所有 niu 会话后运行 'wpm links rebuild --force'",
+    "command.dircolors.error.read_error": "{file}: 读取错误"
   },
   "schema": 1
 }
