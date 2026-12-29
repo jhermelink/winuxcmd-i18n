@@ -1326,6 +1326,8 @@
     "command.ldd.option.unused": "打印未使用的直接依赖项",
     "command.ldd.option.verbose": "打印所有信息",
     "command.ldd.synopsis": "ldd [OPTION]... FILE...",
+    "command.less.error.ambiguous_prefix": "{name} 是有歧义的缩写（运行 \"less --help\" 查看帮助）",
+    "command.less.error.tag_missing": "未定义标签: {tag}",
     "command.less.description": "用于查看文件的分页器，类似 more 但功能更多。\n允许在文件中向后移动以及向前移动。\n\n交互命令包括 SPACE/f、ENTER/j/e、k/y、b、d/u、g/G、NUMg、NUM%、/、?、n、N、:n、:p、:f、=、Ctrl-G、r/R、F 和 q。\nF 在文件末尾等待更多数据（跟踪模式）；使用\n--follow-name 时，被替换的文件会按名称重新接续。--file-size\n在提示符中加入字节计数，--line-num-width 设置\n-N 数字字段的宽度，--rscroll 选择在被截断（-S）行\n边缘显示的字符，--mouse 启用滚轮滚动，\n--incsearch 在输入模式时报告匹配行，并且\n--no-histdups 使搜索历史不含重复项。",
     "command.less.option.IGNORE-CASE": "在所有搜索中忽略大小写",
     "command.less.option.LINE-NUMBERS": "在每行开头显示行号",
