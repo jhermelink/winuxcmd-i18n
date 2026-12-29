@@ -267,6 +267,7 @@
     "command.cp.synopsis": "复制文件和目录",
     "command.cpio.description": "把文件复制到归档中或从归档中复制出来。\n把文件复制到 cpio 归档或从中复制出来，采用新 ASCII 格式\n（newc 070701、crc 070702，带校验和验证）。支持\n创建、解包、列出归档内容，以及复制传递\n模式（-p）。",
     "command.cpio.error.checksum": "cpio: {name}: 校验和错误{detail}",
+    "command.cpio.error.chown": "无法更改 {name} 的所有者：{reason}",
     "command.cpio.error.not_created": "cpio: {name} 未创建：存在更新或同龄的版本",
     "command.cpio.synopsis": "cpio [OPTION]",
     "command.csplit.description": "将由 PATTERN(s) 分隔的 FILE 各部分输出到文件 'xx00'、'xx01'……\n\n长选项的必需参数对于短选项同样是必需的。\n\nPATTERN 是行号或 /regex/ 模式。\n\n注意：此实现支持常见的 GNU 行号、正则表达式、\n跳过、重复、抑制匹配行和空文件行为。",
