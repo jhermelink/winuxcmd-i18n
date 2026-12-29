@@ -769,6 +769,7 @@
     "command.file.option.no-buffer": "不缓冲输出",
     "command.file.option.no-dereference": "不跟随符号链接",
     "command.file.option.no-pad": "不填充输出",
+    "command.file.option.uncompress-noreport": "仅报告压缩文件内容的类型",
     "command.file.option.uncompress": "尝试解压缩文件",
     "command.file.synopsis": "确定文件类型",
     "command.find.description": "在目录层次结构中搜索文件。\n如果未提供路径，则使用 '.'。",
