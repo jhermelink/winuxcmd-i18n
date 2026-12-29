@@ -4052,7 +4052,6 @@
     "legacy.1a5c1d81061e82f8": "file: no magic file format on Windows",
     "legacy.22d21d2dc8949445": " -m, --table-maxout               fill all available space",
     "legacy.2864c2d35a33a31d": " after byte ",
-    "legacy.2e3d2c013ffa35b9": "Usage: file [OPTION...] [FILE]...",
     "legacy.30b383df217483e5": " -N, --table-columns <names>      comma separated columns names",
     "legacy.32f5a7c6cd2797a1": " differ: byte ",
     "legacy.3532d3bc8abe2b3b": " -R, --table-right <columns>      right align text in these columns",
