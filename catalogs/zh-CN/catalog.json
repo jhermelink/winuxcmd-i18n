@@ -2299,6 +2299,7 @@
     "command.sha512sum.option.zero": "以 NUL 结束每个输出行，而不是换行符",
     "command.sha512sum.synopsis": "sha512sum [OPTION]... [FILE]...",
     "command.shred.description": "重复覆盖指定的 FILE，以帮助防止数据恢复。",
+    "command.shred.error.truncate": "截断文件时出错：{reason}",
     "command.shred.option.exact": "不将文件大小向上取整到下一个完整块",
     "command.shred.option.force": "忽略写保护；如有必要则更改权限以允许写入",
     "command.shred.option.iterations": "覆盖 N 次（默认 3 次）",
