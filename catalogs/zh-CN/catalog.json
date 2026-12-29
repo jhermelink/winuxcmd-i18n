@@ -4105,9 +4105,7 @@
     "command.cpio.error.chown": "无法更改 {name} 的所有者：{reason}",
     "command.shred.error.append": "无法覆写仅允许追加的文件描述符",
     "command.shred.error.close": "关闭失败",
-    "command.shred.error.negative": "文件大小为负数",
     "command.shred.error.sync": "同步出错",
-    "legacy.44ae2b1c4533c3c6": "file-5.45",
     "command.file.bzip2": "bzip2 压缩数据，块大小 = {}00k",
     "command.file.checksum": "，校验和 {}",
     "command.file.error.param": "file: 未知参数 {}",
@@ -4125,7 +4123,8 @@
     "command.file.option.special-files": "将特殊文件作为普通文件读取",
     "command.file.option.version": "显示版本信息",
     "command.column.usage": "\n用法：\n column [options] [<file>...]\n\n将列表分列显示。\n\n选项：\n -t, --table                      创建表格\n -n, --table-name <name>          JSON 输出的表名\n -O, --table-order <columns>      指定输出列的顺序\n -C, --table-column <properties>  定义列\n -N, --table-columns <names>      以逗号分隔的列名\n -l, --table-columns-limit <num>  输入列数上限\n -E, --table-noextreme <columns>  计算列宽时忽略这些列中的超长文本\n -d, --table-noheadings           不打印表头\n -m, --table-maxout               填满所有可用空间\n -e, --table-header-repeat        每页重复表头\n -H, --table-hide <columns>       隐藏指定的列\n -R, --table-right <columns>      将这些列的文本右对齐\n -T, --table-truncate <columns>   必要时截断列中的文本\n -W, --table-wrap <columns>       必要时将列中的文本折行\n -L, --keep-empty-lines           保留空行\n -J, --json                       以 JSON 格式输出表格\n\n -r, --tree <column>              用于树形显示的列\n -i, --tree-id <column>           指定父子关系的行 ID 列\n -p, --tree-parent <column>       指定父子关系的父行列\n\n -c, --output-width <width>       输出宽度（字符数）\n -o, --output-separator <string>  输出列分隔符（默认两个空格）\n -s, --separator <string>         输入分隔符\n -x, --fillrows                   优先按行填充\n\n -h, --help                       显示此帮助\n -V, --version                    显示版本\n\n详情请参阅 column(1)。\n",
-    "command.shred.usage": "用法：shred [OPTION]... FILE...\n反复覆写指定的文件，使昂贵的硬件探测手段也难以恢复数据。\n\n如果 FILE 为 -，则覆写标准输出。\n\n长选项的必需参数对相应的短选项同样是必需的。\n  -f, --force    必要时更改权限以允许写入\n  -n, --iterations=N  覆写 N 次（默认为 3 次）\n      --random-source=FILE  从 FILE 读取随机字节\n  -s, --size=N   覆写指定字节数（可使用 K、M、G 等后缀）\n  -u             覆写后释放空间并删除文件\n      --remove[=HOW]  类似 -u，可指定删除方式 HOW，详见下文\n  -v, --verbose  显示进度\n  -x, --exact    文件大小不向上取整到完整块，非普通文件默认如此\n  -z, --zero     最后用零再覆写一次，以隐藏覆写痕迹\n      --help     显示此帮助并退出\n      --version  输出版本信息并退出\n\n指定 --remove (-u) 后删除文件。默认保留文件，因为常见的操作对象包括\n/dev/hda 等通常需要保留的设备文件。\n可选参数 HOW 指定删除目录项的方式：\n'unlink' 使用标准的 unlink 调用。\n'wipe' 先混淆文件名中的字节，再删除。\n'wipesync' 每次混淆字节后还同步到设备。\n默认使用 'wipesync'，这可能很耗时。\n\n注意：shred 假设文件系统和硬件会在原位置覆写数据。许多平台不满足这一条件。\n备份和镜像中也可能留有无法删除的副本，使文件仍可恢复。详情请参阅 GNU coreutils 手册。\n\nGNU coreutils 在线帮助：<https://www.gnu.org/software/coreutils/>\n翻译问题请报告至 <https://translationproject.org/team/>\n完整文档 <https://www.gnu.org/software/coreutils/shred>\n也可在本地运行 info '(coreutils) shred invocation'\n"
+    "command.shred.help": "用法：shred [OPTION]... FILE...\n反复覆写指定的文件，使昂贵的硬件探测手段也难以恢复数据。\n\n如果 FILE 为 -，则覆写标准输出。\n\n长选项的必需参数对相应的短选项同样是必需的。\n  -f, --force    必要时更改权限以允许写入\n  -n, --iterations=N  覆写 N 次（默认为 3 次）\n      --random-source=FILE  从 FILE 读取随机字节\n  -s, --size=N   覆写指定字节数（可使用 K、M、G 等后缀）\n  -u             覆写后释放空间并删除文件\n      --remove[=HOW]  类似 -u，可指定删除方式 HOW，详见下文\n  -v, --verbose  显示进度\n  -x, --exact    文件大小不向上取整到完整块，非普通文件默认如此\n  -z, --zero     最后用零再覆写一次，以隐藏覆写痕迹\n      --help     显示此帮助并退出\n      --version  输出版本信息并退出\n\n指定 --remove (-u) 后删除文件。默认保留文件，因为常见的操作对象包括\n/dev/hda 等通常需要保留的设备文件。\n可选参数 HOW 指定删除目录项的方式：\n'unlink' 使用标准的 unlink 调用。\n'wipe' 先混淆文件名中的字节，再删除。\n'wipesync' 每次混淆字节后还同步到设备。\n默认使用 'wipesync'，这可能很耗时。\n\n注意：shred 假设文件系统和硬件会在原位置覆写数据。许多平台不满足这一条件。\n备份和镜像中也可能留有无法删除的副本，使文件仍可恢复。详情请参阅 GNU coreutils 手册。\n\nGNU coreutils 在线帮助：<https://www.gnu.org/software/coreutils/>\n翻译问题请报告至 <https://translationproject.org/team/>\n完整文档 <https://www.gnu.org/software/coreutils/shred>\n也可在本地运行 info '(coreutils) shred invocation'\n",
+    "command.shred.error.negative_size": "文件大小为负数"
   },
   "schema": 1
 }
